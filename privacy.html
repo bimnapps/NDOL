@@ -25,56 +25,66 @@
 <main>
 
 <h1>NDOL — Privacy Policy</h1>
-<p class="sub">Last updated 5 October 2026</p>
+<p class="sub">Last updated December 12, 2026</p>
 
 <div class="card lead">
   <strong>NDOL does not collect your data. Not some of it — none of it.</strong>
   The app has no account, no server and no analytics, and nothing you write is
-  ever sent to the developer. Everything you write stays in NDOL's storage on
-  your own device — the one exception, your own device backup, is described
-  below. The only network connection NDOL makes at all is to Apple's App Store,
-  and only to check whether you have bought the optional Premium unlock —
-  described below.
+  ever sent to the developer. Everything you write stays on your own device:
+  a copy leaves it only when you share or export something yourself, or in your
+  own device backup, both described below. NDOL has no network code of its
+  own. Its only contact with a network goes through Apple’s own frameworks: the
+  App Store, for the optional Premium unlock — its price, buying it, and checking
+  whether you have it — and for NDOL’s own age rating; and, on iOS 26.2 and later,
+  Apple’s age-range service (which tells NDOL whether an age law applies) and,
+  where one does, its parent-approval service. Both are described below.
 </div>
 
 <h2>What NDOL stores, and where</h2>
 <p>All of the following is written to a private storage area on your device that
-belongs to NDOL, shared only between the app, its widget and its own Control
+belongs to NDOL, shared only between the app, its widgets and its own Control
 Center capture buttons:</p>
 <ul>
   <li>The text of your notes, and their titles, tags, folders and topics</li>
   <li>Voice recordings you make, and the text NDOL transcribes from them</li>
+  <li>Your checklists: their titles, their items and what you’ve checked off</li>
   <li>Handwriting and drawings in your notebooks</li>
-  <li>Photos, document scans and PDF pages you add to a notebook</li>
+  <li>Photos you insert into a note, and photos, document scans and PDF pages you add to a notebook</li>
   <li>Reminders, alarms, due dates and daily tasks you create</li>
-  <li>Your settings: accent colour, appearance and capture preferences</li>
+  <li>Your settings: accent color, appearance and capture preferences</li>
   <li>A small file for the widgets holding only what they draw: a short title
       for each task, reminder and alarm (for a note, its title or first line),
-      dates, and which days you ticked something off. It never contains the rest
-      of a note's text, your handwriting, photos or recordings</li>
-  <li>Ticks you make on the widget, until NDOL applies them to your tasks: which
+      dates, and which days you checked something off. It never contains the rest
+      of a note’s text, your handwriting, photos or recordings</li>
+  <li>Checks you make on the widget, until NDOL applies them to your tasks: which
       task, done or not, and when you tapped — and which page of a long list
       each widget is showing</li>
   <li>A single on/off setting recording whether Premium is unlocked</li>
-  <li>Up to three recent automatic backups of the above</li>
 </ul>
-<p>None of it is transmitted anywhere. There is no copy on any server operated
-by the developer, because there is no such server.</p>
+<p>NDOL never transmits any of it. There is no copy on any server operated
+by the developer, because there is no such server. The only copies that leave
+are ones you make — see “Links, sharing, exporting and copying” and “Device
+backups” below.</p>
 
 <h2>Dictation happens on your device</h2>
-<p>When you speak a note, NDOL uses Apple's on-device speech recognition and
+<p>When you speak a note, NDOL uses Apple’s on-device speech recognition and
 requires it: the app sets <code>requiresOnDeviceRecognition</code> and will
 refuse to transcribe, with an explanation, rather than fall back to sending
 your audio to a server. If your device or language cannot transcribe locally,
-dictation is unavailable instead of going online.</p>
+dictation is unavailable instead of going online. NDOL checks this before
+every stretch of listening, so if on-device recognition stops working partway
+through, transcription stops too while your recording carries on.</p>
+<p>The microphone key on the iOS keyboard, in any text field, is iOS’s own
+dictation rather than NDOL’s. It follows your iOS Dictation settings, not
+the rule above.</p>
 
 <h2>In-app purchases</h2>
 <p>NDOL is free to download. It offers <strong>one</strong> optional in-app
 purchase — <strong>NDOL Premium</strong>, a single one-time purchase, not a
 subscription — which unlocks additional features. You never have to buy it, and
-nothing you have already written is taken away if you don't.</p>
+nothing you have already written is taken away if you don’t.</p>
 <p><strong>The purchase is handled entirely by Apple.</strong> NDOL uses StoreKit,
-Apple's own in-app purchase system, which is part of iOS. It is not an
+Apple’s own in-app purchase system, which is part of iOS. It is not an
 advertising, analytics or third-party tracking service. When you buy or restore
 Premium:</p>
 <ul>
@@ -85,8 +95,8 @@ Premium:</p>
       saying that Premium is unlocked. That setting never leaves the device.</li>
   <li>NDOL asks Apple whether your Apple Account owns the purchase. That question
       goes to Apple, not to the developer, and the answer comes back as yes or
-      no. Apple's handling of it is covered by
-      <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</li>
+      no. Apple’s handling of it is covered by
+      <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a>.</li>
   <li>Apple gives the developer sales and payment reports. Those are aggregate
       and financial — units sold, revenue by region — and do not identify
       individual buyers.</li>
@@ -103,7 +113,9 @@ Premium:</p>
   <li><strong>Photos</strong> — NDOL uses the system photo picker, so it never
       asks for access to your library. You choose a picture and only that
       picture is handed to the app.</li>
-  <li><strong>Notifications</strong> — to deliver reminders you set.</li>
+  <li><strong>Notifications</strong> — to deliver reminders you set, and any
+      of the optional summaries you turn on. If you turn on the Inbox count on
+      the app icon, this permission also covers that badge.</li>
   <li><strong>Alarms</strong> (iOS 26 and later) — so alarms you set can ring
       through Silent Mode. On earlier versions of iOS this permission does not
       exist and alarms arrive as notifications.</li>
@@ -123,10 +135,13 @@ without any of them if you decline.</p>
   <li>Location services</li>
   <li>Cookies or web tracking. Because NDOL does not track you on its own or
       across other apps and websites, it has nothing to change in response to a
-      browser's Do Not Track signal</li>
-  <li>Any third-party SDK, library or service. The one framework NDOL uses that
-      talks to a network at all is Apple's own StoreKit, built into iOS, and only
-      for the in-app purchase described above</li>
+      browser’s Do Not Track signal</li>
+  <li>Any third-party SDK, library or service. The frameworks NDOL uses that can
+      talk to a network are Apple’s own, built into iOS: StoreKit, for the in-app
+      purchase described above and for NDOL’s own age rating, and, on iOS 26.2
+      and later, Apple’s age-range service (which tells NDOL whether an age law
+      applies) and, where one does, its parent-approval service, described
+      below</li>
 </ul>
 <p>Because NDOL does not track you, it never asks for App Tracking Transparency
 permission, and it shares nothing with anyone — there is no third party to
@@ -134,26 +149,38 @@ share it with.</p>
 
 <h2>Keeping, and deleting, your notes</h2>
 <p>Your notes stay until you delete them. Deleting a note also deletes its voice
-recording. NDOL keeps up to three recent automatic backups so a bad day is
-recoverable; older ones are discarded as new ones are made.</p>
-<p><strong>One thing NDOL deletes on its own:</strong> when you tick off a
-repeating daily task, that record of having done it is kept for three days and is
-then permanently deleted, so the list you see each morning is the work still ahead
-of you. Nothing else is removed for you — your notes, your notebooks and your
-other tasks stay until you delete them yourself.</p>
+recording. NDOL makes no backups of its own. If NDOL ever finds a file it can’t
+fully read, it keeps a copy of that file on your device before saving over it.
+You can’t open that copy in the app, and <em>Erase all data</em> removes
+it.</p>
+<p><strong>Two things NDOL deletes on its own.</strong> First, when you check
+off a repeating daily task, that record of having done it is kept for three days
+and is then permanently deleted, so the list you see each morning is the work
+still ahead of you. Second, an alarm you made under Alarms on Home that is
+nothing but the alarm — no note, no other text — is deleted when you stop or
+dismiss it after it rings, if it was a one-time alarm. A repeating alarm, or an
+alarm attached to a note, is not deleted. Nothing else is removed for you — your
+notes, your notebooks and your other tasks stay until you delete them
+yourself.</p>
 <p><strong>You can erase everything at once.</strong> Settings has an
 <em>Erase all data</em> option that removes every note, notebook, page,
-handwriting stroke, imported image and PDF, voice recording, reminder, task,
-local backup and setting from your device in one step. It asks you to confirm
-first, and because there is no cloud copy it cannot be undone — so export
-anything you want to keep before using it. Erasing your data does not cancel a
+handwriting stroke, imported image and PDF, voice recording, reminder, task and
+checklist, and your settings, from your device in one step. A few small technical
+records stay, such as your notebook drawing preference, which one-time notices
+you’ve seen and the App Store age rating NDOL last noted. None of them contains
+anything you wrote. Erasing asks you to confirm
+first, and because there is no cloud copy it cannot be undone. It can only reach
+what is on the device: a file you already shared or saved elsewhere, and any
+iCloud or computer backup of your device, stay as they are. Erasing your data
+does not cancel a
 Premium purchase; that is held by Apple against your Apple Account and can be
 restored.</p>
 <p><strong>Deleting the NDOL app deletes everything it holds.</strong> Because
-there is no cloud copy, that is permanent and cannot be undone by the developer
-or by anyone else. If you want to keep your notes, export them first —
-Settings has a full text export, and notebooks export as PDF or as a
-restorable backup file.</p>
+there is no cloud copy, neither the developer nor anyone else can bring it back
+through NDOL. An iCloud or computer backup of your device may still hold it (see
+“Device backups” below). A notebook you exported as a PDF or saved as a
+notebook backup file, and a note or checklist you shared, are separate copies and
+are not affected.</p>
 
 <h2>How your notes are protected</h2>
 <p>Everything NDOL stores sits in its own container on your device, protected by
@@ -166,8 +193,6 @@ secure:</p>
 <ul>
   <li><strong>Voice recordings</strong> use the strictest level — unreadable
       while your device is locked.</li>
-  <li><strong>Automatic backups</strong> sit one level below, so that a backup
-      already being written can finish even if you lock the device mid-save.</li>
   <li><strong>Note text, handwriting and page images</strong> stay readable once
       you have unlocked the device at least once since it was switched on. This
       is the standard protection iOS gives app data, and it is what lets NDOL
@@ -177,45 +202,61 @@ secure:</p>
 NDOL or for any other app.</p>
 
 <h2>What the Lock Screen can show</h2>
-<p>The "Up Next" Lock Screen widget shows the next thing coming up, including
-its name — for example "Swim practice &middot; 6:00 AM". A Lock Screen is
-visible to anyone holding your phone, including while it is locked, so this is
-worth knowing about.</p>
-<p>You can turn it off: NDOL &rarr; Settings &rarr; Lock Screen &rarr;
-<strong>Show details on Lock Screen</strong>. With it off, the widget shows only
-the kind and the time, never the name — and the same switch covers ringing
-alarms and notifications (below). Nothing is sent anywhere either way — the
-widget reads the same on-device file everything else does.</p>
-<p><strong>Notifications show what the note says, unless you turn that
-off.</strong> Reminders, daily tasks and (before iOS 26) alarms arrive as
-notifications, and by default the notification text is the note's own words —
-that is what makes it useful. With <strong>Show details on Lock Screen</strong>
-off, they say only what they are ("Alarm", "Reminder", "Due today", "Daily
-task") and never the note's words. NDOL cannot tell whether your phone is
-locked, so this applies to banners while it is unlocked too. Notifications
-already delivered before you turn it off keep their words until you clear
-them. If you would
-rather keep the words when unlocked and hide them only when locked, leave the
-switch on and use iOS instead: <strong>Settings &rsaquo; Notifications &rsaquo;
+<p>A Lock Screen is visible to anyone holding your phone, including while it is
+locked, so by default NDOL keeps names off it. The “Up Next” Lock Screen widget
+shows only the kind and the time — for example “Reminder &middot; 6:00 AM” —
+never the name, and a Checklist widget on the Lock Screen shows only its
+progress, never the list’s name or items. The same setting covers ringing
+alarms and notifications (below).</p>
+<p>You can choose to show names: NDOL &rarr; Settings &rarr; Lock Screen &rarr;
+<strong>Show details on Lock Screen</strong>. With it on, Up Next shows the next
+item’s name — “Swim practice &middot; 6:00 AM” — and a Lock Screen Checklist
+widget shows the list’s name and items. Home Screen widgets still show names,
+including in StandBy, which can be visible while your phone is locked. Nothing is
+sent anywhere either way — the
+widgets read on-device files, like everything else in NDOL.</p>
+<p><strong>Notifications say only what they are, unless you turn names
+on.</strong> Reminders, daily tasks and (before iOS 26) alarms arrive as
+notifications. By default they say only what they are (for example “Alarm,”
+“Reminder,” “Due today,” “Daily task”) and never the note’s words. NDOL cannot
+tell whether your phone is locked, so this applies to banners while it is
+unlocked too. With <strong>Show details on Lock Screen</strong> on, they show
+the note’s own words; notifications already delivered before you turn it off
+keep their words until you clear them. If you would
+rather see the words when unlocked and hide them only when locked, turn the
+switch on and use iOS as well: <strong>Settings &rsaquo; Notifications &rsaquo;
 NDOL &rsaquo; Show Previews</strong>, set to <em>When Unlocked</em> or
 <em>Never</em>.</p>
-<p><strong>A ringing alarm shows its name, unless you turn that off.</strong>
-On iOS 26 and later, NDOL's alarms are real system alarms. While one rings, iOS
-shows the start of the alarm's text full-screen, on the Lock Screen too — the
-same as a named alarm in any alarm app — and iOS's Show Previews setting does
-not hide it. With <strong>Show details on Lock Screen</strong> off, a ringing
-alarm says only "Alarm" (or "Daily task"). Turning the switch on or off updates
+<p><strong>A ringing alarm shows its name only if you turn names on.</strong>
+On iOS 26 and later, NDOL’s alarms are real system alarms. While one rings, iOS
+shows the start of the alarm’s text full-screen, on the Lock Screen too — the
+same as a named alarm in any alarm app — and iOS’s Show Previews setting does
+not hide it. By default — with <strong>Show details on Lock Screen</strong> off — a
+ringing alarm says only “Alarm” (or “Daily task”). Turning the switch on or off updates
 alarms you have already set, except one that is ringing or snoozing at that
 moment, which updates the next time you open NDOL.</p>
+<p><strong>The Dynamic Island and Lock Screen can show a ringing alarm’s name
+too.</strong> On iOS 26 and later, while an alarm is ringing or snoozed, its name
+can appear on the Lock Screen and in the Dynamic Island when
+<strong>Show details on Lock Screen</strong> is on. With it off, the default,
+they say only “Alarm” (or “Daily task”). Nothing is sent anywhere.</p>
+<p><strong>Optional summaries say how many, not what.</strong> The daily summary,
+“Plan tomorrow,” and the weekly recap are all off until you turn them on in
+NDOL &rarr; Settings &rarr; Summaries. They say how many things are planned (“Today:
+3 tasks, 1 alarm.”) and never their names, unless you turn on both
+<strong>Show titles in summaries</strong> and <strong>Show details on Lock
+Screen</strong>. The same two switches decide whether the optional “next reminder”
+Live Activity shows the reminder’s name or only “Reminder.” All of these are
+put together on your device from your own notes; nothing is sent anywhere.</p>
 
 <h2>Your notes are in iPhone search</h2>
-<p>NDOL adds your notes to your device's own search index, so that searching from
+<p>NDOL adds your notes to your device’s own search index, so that searching from
 the Home Screen finds a note without you opening NDOL first. That is the point
-of the feature, but it has a consequence worth stating plainly: <strong>a note's
+of the feature, but it has a consequence worth stating plainly: <strong>a note’s
 title and its text can appear in iPhone search results, and in Siri
 Suggestions, outside the app.</strong></p>
 <p>This still happens entirely on your device — the index belongs to iOS, not to
-NDOL, and nothing is sent anywhere. But it is not inside NDOL's private
+NDOL, and nothing is sent anywhere. But it is not inside NDOL’s private
 container either, and if your device is set to allow search from the Lock
 Screen, results can be visible there.</p>
 <p>You can turn it off at any time: <strong>Settings &rsaquo; Siri &amp; Search
@@ -223,7 +264,8 @@ Screen, results can be visible there.</p>
 <em>Show Content in Search</em>. Archived notes are never indexed, and deleting
 a note removes it from the index.</p>
 <p><strong>Siri shortcuts.</strong> NDOL offers shortcuts such as
-<em>Speak a Note</em> and <em>Type a Note</em> that you can run with Siri. iOS
+<em>New Voice Note</em> and <em>New Typed Note</em> (shown as <em>Voice Note</em>
+and <em>Typed Note</em> on some screens) that you can run with Siri. iOS
 learns which shortcuts you use and when, the same as for any app. That stays
 on your device and NDOL is not told about it.</p>
 
@@ -231,33 +273,66 @@ on your device and NDOL is not told about it.</p>
 <p>Tapping a link — to this policy, the terms or the support page, or a web
 address inside your own note — opens it in your browser, outside NDOL. NDOL
 itself does not load the page or send anything with it.</p>
-<p>When you share a note, export a notebook as a PDF or text, or save a backup
-file, you choose where that copy goes — another app, AirDrop, Files, Mail,
+<p>When you share a note or a checklist, export a notebook as a PDF, or save a
+notebook backup file, you choose where that copy goes — another app, AirDrop, Files, Mail,
 Messages, or a person. From that moment it is outside NDOL and outside this
 policy, and it is governed by wherever you sent it. NDOL cannot reach it or take
 it back.</p>
-<p>Tapping <em>Copy</em> puts a note's text on your device's clipboard, which any
+<p>Tapping <em>Copy</em> puts a note’s text on your device’s clipboard, which any
 app you paste into can read. <strong>NDOL never reads your clipboard</strong> —
 it only ever writes to it, and only when you tap Copy.</p>
 
+<h2>Checklists you share or receive</h2>
+<p>Checklists are stored on your device with the rest of NDOL’s data. A
+checklist leaves your device only when you share it yourself, as a small
+<code>.ndolist</code> file sent through the iOS share sheet to people and apps
+you choose. The file holds the title and items — not which items are checked,
+not your name, and nothing about your device. A checklist someone sends you is
+shown to you first and is only added if you tap Add.</p>
+
 <h2>Device backups</h2>
-<p>One honest exception to "nothing leaves the device": if you use iCloud Backup
-or back your device up to a computer, NDOL's storage is included, the same as
-any other app's. That copy is made by Apple under your own Apple Account and is
-governed by Apple's privacy policy. The developer has no access to it.</p>
+<p>One honest exception to “nothing leaves the device”: if you use iCloud Backup
+or back your device up to a computer, NDOL’s storage is included, the same as
+any other app’s. That copy is made by Apple under your own Apple Account and is
+governed by Apple’s privacy policy. The developer has no access to it.</p>
 
 <h2>Who this app is for</h2>
 <p>NDOL is intended for users aged 13 and over. It is not directed to children
 under 13, it is not in the App Store Kids Category, and it does not knowingly
 collect personal information from anyone — including children — because it
 does not collect personal information at all.</p>
+<p>Where a law requires apps to check age (for example in some US states),
+iOS may ask whether to share your age range with NDOL. NDOL uses the answer for
+one question only: does a significant change to the app need a parent or
+guardian’s approval (or, for an adult, a notice)? On iOS 26.4 and later NDOL asks
+iOS that question directly, whether or not you share your range. On iOS 26.2 and
+26.3 it reads the answer from what you share, and learns nothing if you don’t.
+NDOL never uses your age bracket, and never stores, logs or sends your age range.
+If a parent’s approval is needed, NDOL asks for it through Apple, which delivers
+the request to the parent; NDOL’s part of it is one fixed sentence saying the
+app’s age rating has changed. While that approval is pending, NDOL keeps a small
+note on your device that it is waiting, and removes it once they approve. NDOL
+has nothing that differs by age.</p>
+
+<h2>If you contact us</h2>
+<p>NDOL itself never contacts anyone and never receives anything from you. But if
+you email the support address below, we receive your email address and whatever
+you write or attach. We use that only to reply to you and to fix the problem you
+raised. We do not add you to any list, do not use it for marketing, and do not
+share it, except where the law requires. We keep the email for as long as it
+takes to deal with it and no longer than 12 months, then delete it. You can ask
+us to delete it sooner by emailing the same address. Your email provider and ours
+(Apple, for an iCloud address) handle the message in transit under their own
+policies.</p>
 
 <h2>Your rights</h2>
-<p>Privacy laws such as the GDPR and the CCPA give you rights to access,
-correct, export and delete personal data a company holds about you. The
-developer of NDOL holds no personal data about you, so there is nothing to
-request. Your notes are already entirely in your possession: you can read,
-change, export and delete them yourself at any time, in the app. NDOL does not
+<p>Privacy laws such as the GDPR, the CCPA and Canada’s PIPEDA give you rights to
+access, correct, export and delete personal data a company holds about you. The
+only personal data we ever hold is the content of an email you send us (see “If
+you contact us”); you can ask to see or delete it at any time. NDOL itself holds
+no personal data about you, so there is nothing else to request. Your notes are already entirely in your possession: you can read,
+change and delete them yourself at any time, in the app, and share a note’s text or a
+checklist or export a notebook whenever you want a copy. NDOL does not
 sell or share personal information, because it has none to sell or share.</p>
 
 <h2>Changes to this policy</h2>
@@ -267,8 +342,12 @@ sends your notes off your device — this page will be updated <em>before</em>
 that version is released, and the change will be described here rather than made
 quietly.</p>
 
-<h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:bimnapps@icloud.com">bimnapps@icloud.com</a></p>
+<h2>Who we are, and how to reach us</h2>
+<p>NDOL is published by its developer in the United States (“the developer,”
+“we”). The person responsible for privacy is the developer, reachable at the
+email address below.</p>
+<p>Questions about this policy, or requests about an email you sent us:
+<a href="mailto:bimnapps@icloud.com">bimnapps@icloud.com</a></p>
 
 <footer>
   NDOL — privacy policy. See also the <a href="terms.html">terms of use</a>
